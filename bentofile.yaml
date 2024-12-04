@@ -1,0 +1,10 @@
+service: 'service:ChronosService'
+labels:
+  stage: 'dev'
+include:
+  - '*.py'
+exclude:
+  - 'data'
+python:
+  requirements_txt:
+    'bento-req.txt'
