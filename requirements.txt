@@ -1,2 +1,5 @@
 bentoml
+sktime
+ipykernel
+matplotlib
 -r bento-req.txt

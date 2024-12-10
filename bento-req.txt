@@ -1,4 +1,4 @@
 transformers
-chronos
+chronos-forecasting
 torch
 numpy<2.0
