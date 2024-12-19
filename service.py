@@ -16,9 +16,9 @@ class ChronosService:
         )
 
     @bentoml.api
-    def predict(self, context: Annotated[torch.Tensor, Shape((5, 168)), DType("float32")] = Field(
+    def predict(self, predict_context: Annotated[torch.Tensor, Shape((5, 168)), DType("float32")] = Field(
         description="Tensor of 5 time series of length 24*7=168"),
                 prediction_length: int = Field(description="Length of prediction"),
                 num_samples: int = Field(description="Number of samples to predict for")):
-        forecast = self.pipeline.predict(list(context), prediction_length, num_samples)
+        forecast = self.pipeline.predict(list(predict_context), prediction_length, num_samples)
         return forecast
