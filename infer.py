@@ -2,7 +2,6 @@ import bentoml
 from sktime.datasets import load_tsf_to_dataframe
 import pandas as pd
 import torch
-import numpy as np
 
 def load_data() -> pd.DataFrame:
     df, _ = load_tsf_to_dataframe('data/traffic_hourly_dataset.tsf', return_type='default_tsf')
