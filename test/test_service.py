@@ -1,10 +1,11 @@
 from unittest.mock import patch, MagicMock
 import torch
 from service import ChronosService
+import pytest
 
-
+@pytest.mark.asyncio
 @patch('service.ChronosPipeline.from_pretrained')
-def test_predict(mock_pipeline):
+async def test_predict(mock_pipeline):
 
     num_timeseries = 5
     num_samples = 1
@@ -18,7 +19,7 @@ def test_predict(mock_pipeline):
     mock_pipeline.return_value = mock_predict
 
     service = ChronosService()
-    forecast = service.predict(predict_context=context, prediction_length=prediction_length, num_samples=num_samples)
+    forecast = await service.predict(predict_context=context, prediction_length=prediction_length, num_samples=num_samples)
 
     mock_pipeline.assert_called_once()
     assert isinstance(forecast, torch.Tensor), "The output should be a pytorch tensor"
