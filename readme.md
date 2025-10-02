@@ -1,5 +1,5 @@
 # BentoML Chronos
-The code in this repository was used to investigate the Bento ML inference service using a simple example with the Chronos timeseries forecasting LLM. There's an article in my blog about it here.
+The code in this repository was used to investigate the Bento ML inference service using a simple example with the Chronos timeseries forecasting LLM. There's an [article in my blog about it](https://pagrim.github.io/post/bentoml-chronos/).
 
 ## Usage
 In a virtual environment install the python requirements. This will install packages to run local inference as well as run the BentoML service as a local Docker container:
