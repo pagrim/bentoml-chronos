@@ -35,3 +35,6 @@ exclude = ["data/"]
 
 [tool.bentoml.build.labels]
 stage = "dev"
+
+[tool.bentoml.build.docker]
+dockerfile_template = "Dockerfile"
