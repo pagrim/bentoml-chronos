@@ -12,7 +12,8 @@ dependencies = [
     "transformers (>=4.56.2,<5.0.0)",
     "chronos-forecasting (>=1.5.3,<2.0.0)",
     "torch (<2.3.0)", # pytorch only supports intel chip mac below 2.3.0
-    "numpy (<2.0)"
+    "numpy (<2.0)",
+    "bentoml (>=1.4.25,<2.0.0)"
 ]
 
 
@@ -21,7 +22,6 @@ requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [tool.poetry.group.dev.dependencies]
-bentoml = "^1.4.25"
 sktime = "^0.39.0"
 ipykernel = "^6.30.1"
 matplotlib = "^3.10.6"

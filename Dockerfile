@@ -1,4 +1,2 @@
-FROM python:3.10-slim
-
-RUN rm -rf /var/lib/apt/lists/* && apt-get update && apt-get install -y --no-install-recommends \
-    ca-certificates gnupg2 bash build-essential git
+FROM python:3.10-slim-bookworm
+RUN echo 'Acquire::http::Pipeline-Depth 0;\nAcquire::http::No-Cache true;\nAcquire::BrokenProxy true;\n' > /etc/apt/apt.conf.d/99fixbadproxy
