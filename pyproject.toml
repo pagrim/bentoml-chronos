@@ -16,6 +16,8 @@ dependencies = [
     "bentoml (>=1.4.25,<2.0.0)"
 ]
 
+[tool.poetry]
+package-mode = false
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
@@ -37,4 +39,4 @@ exclude = ["data/"]
 stage = "dev"
 
 [tool.bentoml.build.docker]
-dockerfile_template = "Dockerfile"
+base_image = "py310-slim-bookworm-base:latest"
