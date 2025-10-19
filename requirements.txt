@@ -1,7 +1,0 @@
-bentoml
-sktime
-ipykernel
-matplotlib
-pytest
-pytest-asyncio
--r bento-req.txt

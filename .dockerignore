@@ -1,0 +1,6 @@
+data/*.zip
+data/*.tsf
+.venv*
+.idea/
+*__pycache__
+*.ipynb_checkpoints
