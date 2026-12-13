@@ -1,0 +1,3 @@
+# Ignore jupyter notebooks for purpose of computing language 
+notebooks/*.ipynb linguist-documentation
+
